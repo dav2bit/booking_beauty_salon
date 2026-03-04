@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your name - Unveil Your Inner Glow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'aurora-dark': 'var(--color-text-dark)',
+                        'aurora-gold': 'var(--color-gold-accent)',
+                        'aurora-light-bg': 'var(--color-primary-bg)',
+                        'aurora-accent-bg': 'var(--color-accent-bg)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-aurora-light-bg shadow-sm">
+        <nav class="section-container flex justify-between items-center py-4">
+            <div class="text-2xl font-serif font-bold text-aurora-dark tracking-wider">
+                <span class="text-aurora-gold">you Name</span> beautyhome
+            </div>
+            <div class="hidden md:flex space-x-8 items-center text-sm font-medium uppercase">
+                <a href="#hero" class="nav-link text-aurora-dark">Home</a>
+                <a href="#about" class="nav-link text-aurora-dark">Մեր մասին</a>
+                <a href="#services" class="nav-link text-aurora-dark">Ծառայություններ</a>
+                <a href="#gallery" class="nav-link text-aurora-dark">Նկարներ</a>
+                <a href="#booking" class="nav-link text-aurora-dark">Կապ</a>
+                <a href="#booking" class="btn-primary px-4 py-2 rounded-md text-xs tracking-wider shadow-md">Ամրագրել Հիմա</a>
+            </div>
+            <!-- Mobile Menu Button Placeholder -->
+            <button id="mobileMenuButton" class="md:hidden text-aurora-dark focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobileMenu" class="hidden md:hidden fixed inset-0 bg-aurora-light-bg bg-opacity-95 z-40 flex flex-col items-center justify-center space-y-8 text-xl uppercase font-semibold">
+            <a href="#hero" class="nav-link text-aurora-dark hover:text-aurora-gold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Home</a>
+            <a href="#about" class="nav-link text-aurora-dark hover:text-aurora-gold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">About Us</a>
+            <a href="#services" class="nav-link text-aurora-dark hover:text-aurora-gold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Services</a>
+            <a href="#gallery" class="nav-link text-aurora-dark hover:text-aurora-gold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Gallery</a>
+            <a href="#booking" class="nav-link text-aurora-dark hover:text-aurora-gold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Contact</a>
+            <a href="#booking" class="btn-primary px-6 py-3 rounded-lg text-sm tracking-wider shadow-md" onclick="document.getElementById('mobileMenu').classList.add('hidden')">Book Now</a>
+            <button id="closeMobileMenu" class="absolute top-6 right-6 text-aurora-dark focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section-container flex flex-col md:flex-row items-center justify-between pt-20 pb-24 md:pb-32">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-5xl md:text-7xl font-serif font-light leading-tight mb-4">
+                    ԲԱՑԱՀԱՅՏԵՔ ՁԵՐ <span class="text-aurora-gold block md:inline">ՆԵՐՔԻՆ ԼՈՒՅՍԸ։</span>
+                </h1>
+                <p class="text-lg mb-8 max-w-md">
+                   «Այստեղ գեղեցկությունը դառնում է արվեստ, իսկ խնամքը՝ առօրյա »🥰  
+                </p>
+                <a href="#booking" class="btn-primary inline-block px-10 py-4 rounded-lg text-sm font-semibold uppercase tracking-wider shadow-xl">
+                    Ամրագրել Հիմա
+                </a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- Placeholder for main beauty image -->
+                <div class="w-full max-w-lg h-96 bg-gray-200 rounded-xl shadow-2xl overflow-hidden">
+                    <img src="images/1.png" alt="Woman with glowing skin" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section-bg-accent section-container">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 flex justify-center">
+                    <!-- Placeholder for therapist team illustration -->
+                    <div class="w-full max-w-sm h-80 bg-gray-300 rounded-xl shadow-lg overflow-hidden">
+                        <img src="images/2.png" alt="Our Expert Therapists" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl md:text-5xl font-serif font-light mb-6">
+                        MEET OUR <span class="text-aurora-gold">EXPERT</span> THERAPISTS.
+                    </h2>
+                    <p class="text-base mb-6 leading-relaxed">
+                            Ողջույն,։ Իմ փոքրիկ ու լուսավոր անկյունում ես ստեղծել եմ մի միջավայր, որտեղ դուք կարող եք կտրվել առօրյա հոգսերից և նվիրել ժամանակ  ձեզ։
+
+                            Ի տարբերություն մեծ սրահների՝ այստեղ չկա աղմուկ և հերթեր։ Միայն դուք եք և իմ մասնագիտական հոգատարությունը։ Ես հավատում եմ, որ յուրաքանչյուր այցելու անհատականություն է, այդ պատճառով աշխատանքիս մեջ դնում եմ իմ ամբողջ ջերմությունն ու փորձը։
+
+                            Ինչու՞ ընտրել ինձ.
+
+                            Անհատական մոտեցում. ողջ ուշադրությունս միայն ձեզ է։
+
+                            Հարմարավետություն. տնային ջերմություն և պրոֆեսիոնալ սպասարկում։
+
+                            Որակ. օգտագործում եմ միայն լավագույն նյութերը, որովհետև ձեր գեղեցկությունն իմ այցեքարտն է։
+
+                            Սիրով սպասում եմ ձեզ՝ միասին ստեղծելու ձեր կատարյալ կերպարը։»
+                    </p>
+                    
+                    <div class="flex justify-around text-center">
+                        <div class="flex flex-col items-center">
+                            <span class="text-3xl mb-1 text-aurora-gold">♡</span> <!-- Placeholder icon for heart/passion -->
+                            <span class="text-sm font-semibold uppercase">SKILLED</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-3xl mb-1 text-aurora-gold">★</span> <!-- Placeholder icon for star/experience -->
+                            <span class="text-sm font-semibold uppercase">EXPERIENCED</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-3xl mb-1 text-aurora-gold">✨</span> <!-- Placeholder icon for sparkle/passion -->
+                            <span class="text-sm font-semibold uppercase">PASSIONATE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-container">
+            <h2 class="text-center text-4xl md:text-5xl font-serif font-light mb-12">
+                SERVICES
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1 -->
+                <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl text-aurora-gold">🧖‍♀️</span> <!-- Placeholder Icon -->
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-aurora-dark">Դիմահարդարում</h3>
+                    <p class="text-xs mb-4 flex-grow">Signature faentl co all experience of peecen and soncnonel island.</p>
+                    <p class="text-2xl font-bold text-aurora-gold mb-3">$80</p>
+                    <button class="btn-primary w-full py-2 text-xs uppercase rounded tracking-wide">BOOK NOW</button>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl text-aurora-gold">💇‍♀️</span> <!-- Placeholder Icon -->
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-aurora-dark">Վարսահարդարում</h3>
+                    <p class="text-xs mb-4 flex-grow">Balayage & ceting and edmnhogy techinique and engilened tuetnee.</p>
+                    <p class="text-2xl font-bold text-aurora-gold mb-3">$150</p>
+                    <button class="btn-primary w-full py-2 text-xs uppercase rounded tracking-wide">BOOK NOW</button>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl text-aurora-gold">💅</span> <!-- Placeholder Icon -->
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-aurora-dark">Մատնահարդարում/ոտնահարդարում</h3>
+                    <p class="text-xs mb-4 flex-grow">Loarmy mrnitese and mrh contenbale nstb taclary cersinn manicue.</p>
+                    <p class="text-2xl font-bold text-aurora-gold mb-3">$45</p>
+                    <button class="btn-primary w-full py-2 text-xs uppercase rounded tracking-wide">BOOK NOW</button>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg border border-gray-100">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl text-aurora-gold">👑</span> <!-- Placeholder Icon -->
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-aurora-dark">Ամբողջ փաթեթ</h3>
+                    <p class="text-xs mb-4 flex-grow">The Fjd appnmors apa anternsas and suplemnts tos the main package.</p>
+                    <p class="text-2xl font-bold text-aurora-gold mb-3">$250</p>
+                    <button class="btn-primary w-full py-2 text-xs uppercase rounded tracking-wide">BOOK NOW</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-bg-accent section-container">
+            <h2 class="text-center text-4xl md:text-5xl font-serif font-light mb-12">
+                OUR GALLERY
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Image Placeholder 1 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-1.jpg" alt="Hair style" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+                <!-- Image Placeholder 2 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-2.jpg" alt="Hair style" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+                <!-- Image Placeholder 3 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-3.jpg" alt="Nails" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+                <!-- Image Placeholder 4 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-4.jpg" alt="Nails" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+                <!-- Image Placeholder 5 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-5.jpg" alt="Client smiling" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+                <!-- Image Placeholder 6 -->
+                <div class="relative rounded-lg overflow-hidden shadow-xl group cursor-pointer">
+                    <img src="placeholder-gallery-6.jpg" alt="Salon interior" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-10 flex items-end p-4">
+                        <button class="btn-primary opacity-0 group-hover:opacity-100 transition duration-300 px-4 py-1 text-xs rounded">VIEW DETAILS</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Contact Section -->
+        <section id="booking" class="section-container">
+            <h2 class="text-center text-4xl md:text-5xl font-serif font-light mb-12">
+                BOOKING & CONTACT
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="p-6 bg-white rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-serif mb-6 text-aurora-dark">CONTACT</h3>
+                    
+                    <div class="flex items-start mb-4">
+                        <span class="text-xl mr-4 text-aurora-gold">📍</span>
+                        <div>
+                            <p class="font-semibold">Address</p>
+                            <p class="text-sm">1231 Maroorkfsland Street, Deoon, NY 12103</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center mb-4">
+                        <span class="text-xl mr-4 text-aurora-gold">📞</span>
+                        <div>
+                            <p class="font-semibold">Phone</p>
+                            <p class="text-sm">1123 353 7899</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center mb-6">
+                        <span class="text-xl mr-4 text-aurora-gold">✉️</span>
+                        <div>
+                            <p class="font-semibold">Email</p>
+                            <p class="text-sm">email@aurorabeauty.com</p>
+                        </div>
+                    </div>
+
+                    <h4 class="text-xl font-serif mb-4 text-aurora-dark border-t pt-4 mt-4">SOCIAL MEDIA</h4>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-2xl text-gray-500 hover:text-aurora-gold transition">FB</a> <!-- Placeholder for Facebook Icon -->
+                        <a href="#" class="text-2xl text-gray-500 hover:text-aurora-gold transition">IG</a> <!-- Placeholder for Instagram Icon -->
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="p-8 section-bg-accent rounded-xl shadow-xl">
+                    <form id="bookingForm" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-1">YOUR NAME</label>
+                            <input type="text" id="name" name="name" required class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium mb-1">PHONE NUMBER</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold">
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="service" class="block text-sm font-medium mb-1">SELECT SERVICE</label>
+                                <select id="service" name="service" required class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold bg-white appearance-none">
+                                    <option value="" disabled selected>Choose a service</option>
+                                    <option value="Signature Facial">$80 - Signature Facial</option>
+                                    <option value="Balayage & Styling">$150 - Balayage & Styling</option>
+                                    <option value="Luxury Manicure">$45 - Luxury Manicure</option>
+                                    <option value="The Full Spa Package">$250 - The Full Spa Package</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="date" class="block text-sm font-medium mb-1">PREFERRED DATE</label>
+                                <input type="date" id="date" name="date" required class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold bg-white">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="time" class="block text-sm font-medium mb-1">PREFERRED TIME</label>
+                                <select id="time" name="time" required class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold bg-white appearance-none">
+                                    <option value="" disabled selected>Select a time</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">01:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="17:00">05:00 PM</option>
+                                    <option value="18:00">06:00 PM</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="therapist" class="block text-sm font-medium mb-1">PREFERRED THERAPIST</label>
+                                <select id="therapist" name="therapist" class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold bg-white appearance-none">
+                                    <option value="Any">Any Available</option>
+                                    <option value="Therapist A">Therapist A</option>
+                                    <option value="Therapist B">Therapist B</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="requests" class="block text-sm font-medium mb-1">ANY SPECIAL REQUESTS?</label>
+                            <textarea id="requests" name="requests" rows="3" class="w-full p-3 border border-gray-300 rounded-md focus:ring-aurora-gold focus:border-aurora-gold"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full py-3 mt-4 rounded-lg text-md font-bold uppercase tracking-wider shadow-lg">
+                            CONFIRM YOUR BOOKING
+                        </button>
+                        <p id="formMessage" class="text-center mt-2 text-sm font-medium"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-aurora-accent-bg py-8 mt-10">
+        <div class="section-container text-center text-xs text-aurora-dark">
+            &copy; 2026 AURORA BEAUTY. All rights reserved. | Designed by Expert Frontend Developer.
+        </div>
+    </footer>
+
+   <script src="index.js"></script>
+</body>
+</html>
